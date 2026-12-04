@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 470 · **Forks**: 103 · **Open issues**: 416 · **Contributors**: 19
+- **Stars**: 470 · **Forks**: 104 · **Open issues**: 416 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 3 | 3 | 11 | 0 | 6 | 0 |
-| last60d | 2026-10-04 | 33 | 40 | 12 | 7 | 9 | 37 |
-| 90d | 2026-09-04 | 59 | 69 | 13 | 26 | 10 | 65 |
-| last180d | 2026-06-06 | 100 | 150 | 13 | 36 | 10 | 123 |
-| 360d | 2025-12-08 | 100 | 319 | 13 | 57 | 11 | 239 |
-| last720d | 2024-12-13 | 100 | 400 | 13 | 69 | 14 | 574 |
+| 30d | 2026-11-04 | 3 | 3 | 11 | 0 | 6 | 0 |
+| last60d | 2026-10-05 | 33 | 36 | 12 | 7 | 9 | 37 |
+| 90d | 2026-09-05 | 59 | 69 | 13 | 26 | 10 | 65 |
+| last180d | 2026-06-07 | 100 | 150 | 13 | 36 | 10 | 123 |
+| 360d | 2025-12-09 | 100 | 319 | 13 | 57 | 11 | 239 |
+| last720d | 2024-12-14 | 100 | 400 | 13 | 69 | 14 | 574 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for wakatime-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:26:41Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:30:59Z._
