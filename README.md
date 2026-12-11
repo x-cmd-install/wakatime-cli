@@ -14,11 +14,11 @@ x install wakatime-cli
 
 ## Code insight
 
-Total: **100,080** lines of code across **867** files in the top 5 languages.
+Total: **100,082** lines of code across **867** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 94,298 | 4,384 | 19,873 | 760 |
+| Go | 94,300 | 4,384 | 19,873 | 760 |
 | Json | 2,343 | 0 | 0 | 88 |
 | Python | 1,096 | 18 | 37 | 14 |
 | Makefile | 951 | 165 | 193 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.28.4` (2026-11-05)
-- **Last commit**: 2026-11-05
+- **Last commit**: 2026-12-11
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 470 · **Forks**: 106 · **Open issues**: 419 · **Contributors**: 19
+- **Stars**: 470 · **Forks**: 107 · **Open issues**: 419 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 850 · **Merged PRs**: 1105 · **Open PRs**: 14 · **Closed issues**: 398 · **Open issues**: 21 · **Commits**: 1936
+- **Releases**: 850 · **Merged PRs**: 1106 · **Open PRs**: 14 · **Closed issues**: 398 · **Open issues**: 21 · **Commits**: 1938
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 10 | 0 | 7 | 0 |
-| last60d | 2026-10-11 | 26 | 27 | 13 | 5 | 12 | 22 |
-| 90d | 2026-09-11 | 59 | 69 | 14 | 24 | 13 | 65 |
-| last180d | 2026-06-13 | 100 | 145 | 14 | 35 | 13 | 118 |
-| 360d | 2025-12-15 | 100 | 319 | 14 | 57 | 14 | 239 |
-| last720d | 2024-12-20 | 100 | 396 | 14 | 68 | 17 | 568 |
+| 30d | 2026-11-11 | 0 | 1 | 9 | 0 | 6 | 1 |
+| last60d | 2026-10-12 | 26 | 26 | 13 | 5 | 12 | 23 |
+| 90d | 2026-09-12 | 59 | 70 | 14 | 24 | 13 | 66 |
+| last180d | 2026-06-14 | 100 | 143 | 14 | 35 | 13 | 119 |
+| 360d | 2025-12-16 | 100 | 320 | 14 | 57 | 14 | 240 |
+| last720d | 2024-12-21 | 100 | 397 | 14 | 68 | 17 | 570 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for wakatime-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:05:33Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:15:56Z._
