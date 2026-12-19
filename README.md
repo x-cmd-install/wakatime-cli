@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 5 | 6 | 1 | 7 | 4 |
-| last60d | 2026-10-19 | 10 | 15 | 14 | 4 | 12 | 12 |
-| 90d | 2026-09-19 | 58 | 70 | 15 | 24 | 14 | 62 |
-| last180d | 2026-06-21 | 100 | 124 | 15 | 36 | 14 | 108 |
-| 360d | 2025-12-23 | 100 | 324 | 15 | 57 | 15 | 243 |
-| last720d | 2024-12-28 | 100 | 401 | 15 | 69 | 18 | 576 |
+| 30d | 2026-11-19 | 2 | 5 | 6 | 1 | 7 | 4 |
+| last60d | 2026-10-20 | 10 | 15 | 14 | 3 | 12 | 12 |
+| 90d | 2026-09-20 | 57 | 67 | 15 | 24 | 14 | 62 |
+| last180d | 2026-06-22 | 100 | 124 | 15 | 36 | 14 | 108 |
+| 360d | 2025-12-24 | 100 | 324 | 15 | 57 | 15 | 243 |
+| last720d | 2024-12-29 | 100 | 401 | 15 | 69 | 18 | 576 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for wakatime-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:58:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:19:04Z._
