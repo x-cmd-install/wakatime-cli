@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2079,
       "digest": "sha256:327241584c5711bb44475fff57f9b795451eea1cd518eef6a79109e921720f39",
-      "download_count": 72,
+      "download_count": 75,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:34Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/checksums_sha256.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8567127,
       "digest": "sha256:c407db29304d2dc945c23db1cf09ee55d47c21515b1c64984d4385d632364259",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-android-arm.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8218341,
       "digest": "sha256:4d06c246b8b6569251b018db515dad67835ae9fc051457b111b84aeaed00915b",
-      "download_count": 641,
+      "download_count": 752,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-android-arm64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8776122,
       "digest": "sha256:d1d478a5ca606faafec7dfdb222bcc8c8147c6f0d9faaf88630cd77caf48ce8e",
-      "download_count": 3005,
+      "download_count": 3312,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-darwin-amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7957758,
       "digest": "sha256:a523aaa2c92e83d961f1d4584ff4b54de0c7e060b88f6cc0f6c4bdf030b95c1a",
-      "download_count": 43723,
+      "download_count": 47551,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-darwin-arm64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6291095,
       "digest": "sha256:5bcafa6ba2bffd0663898610f9314c42cacabe064d878bc553cd5b1ab97ad386",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-freebsd-386.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8418673,
       "digest": "sha256:e542c10f9d7540141a35f991a24bb82772936fd46e19370d474ccad1e6fb72d8",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-freebsd-amd64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6273926,
       "digest": "sha256:39ca51c628eb09b9a118dbf4c17ffc5f2130e63ba0ac2fda98a702176788a00d",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-freebsd-arm.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8177345,
       "digest": "sha256:4d9816adfa1afe731b9f1f4f3355e1b093219989b12e2d385f241ce3be42c2e6",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-linux-386.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8565284,
       "digest": "sha256:5f7cb14209d955ac8c87666c87325885fdfa9e742cc69f3f73ccf7c266996e61",
-      "download_count": 30450,
+      "download_count": 33123,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-linux-amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8148578,
       "digest": "sha256:1f0edcc5df1245b3995d8cef33ba79a35b2a0b9d0a3c407fe695e9cc3ee608b6",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-linux-arm.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 7853885,
       "digest": "sha256:16b97d6a71f2399b376ba018807405b1c0ea78f032c1a43597873387c395cc76",
-      "download_count": 641,
+      "download_count": 697,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-linux-arm64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 8123180,
       "digest": "sha256:f8630a25b3aab9cf111237afb466096d5d937da2ba4667786fcaa7e26f8ecdb7",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-linux-riscv64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 6280332,
       "digest": "sha256:b216c3c580ffb8e8c17424ccacd205c1d582523f7040d9cc430afd620eb7cef6",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-netbsd-386.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 6528091,
       "digest": "sha256:795b96041e07644d4367894521f156204782aae997d5e3bd0048df7ff61d330f",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-netbsd-amd64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 6259341,
       "digest": "sha256:a128469458dfc0cb4e5ad2f0218805dd812e80c677c1a51fb1407e9621ed56bc",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-netbsd-arm.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 6290374,
       "digest": "sha256:f0f14b35041db56319bc59db07e2dd999421840d628fd6cebdd5c7b4e5c75f59",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-openbsd-386.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 8410531,
       "digest": "sha256:5900728987eabb351605badc28919556cdcecfd109fa03536b47be81b4f92e40",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-openbsd-amd64.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 6271766,
       "digest": "sha256:8bd26be063f64d4d1c7ed1c808b376bcb48f0b7060bdcab5a96123a33e8ddebc",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-openbsd-arm.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 7719757,
       "digest": "sha256:1cb6796421d1b247163f6b76c8deaa4cf7d2a031a13679c8cb110a09b8640bbb",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-openbsd-arm64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 8414341,
       "digest": "sha256:62bd8910e6accad6de21f1f96fe227b456abc693dd3711a78025919928ae3890",
-      "download_count": 74,
+      "download_count": 83,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-386.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 8655684,
       "digest": "sha256:ab72bd0b49835fc20975193aa6a239ee3397e718f2a600354a03a9f4f24f2650",
-      "download_count": 60168,
+      "download_count": 66289,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-amd64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 7864117,
       "digest": "sha256:9d930b3193846d26a7dd3d51116341bc99973749b85a6bac84a1ccd965059a1c",
-      "download_count": 286,
+      "download_count": 306,
       "created_at": "2026-12-14T03:29:34Z",
       "updated_at": "2026-12-14T03:29:35Z",
       "browser_download_url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-arm64.zip"
