@@ -48,22 +48,22 @@ x install wakatime-cli
 
 ## 流行度
 
-- **Star**: 470 · **Fork**: 108 · **开放 issue**: 421 · **贡献者**: 20
+- **Star**: 470 · **Fork**: 106 · **开放 issue**: 422 · **贡献者**: 20
 
 ## 累计统计
 
-- **发布数**: 852 · **已合并 PR**: 1110 · **开放 PR**: 15 · **已关闭 issue**: 399 · **开放 issue**: 22 · **提交数**: 1944
+- **发布数**: 852 · **已合并 PR**: 1110 · **开放 PR**: 15 · **已关闭 issue**: 399 · **开放 issue**: 23 · **提交数**: 1944
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 5 | 6 | 1 | 7 | 4 |
-| last60d | 2026-10-22 | 10 | 13 | 13 | 3 | 11 | 7 |
-| 90d | 2026-09-22 | 52 | 65 | 15 | 21 | 14 | 50 |
-| last180d | 2026-06-24 | 100 | 118 | 15 | 36 | 14 | 92 |
-| 360d | 2025-12-26 | 100 | 324 | 15 | 57 | 15 | 243 |
-| last720d | 2024-12-31 | 100 | 401 | 15 | 69 | 18 | 576 |
+| 30d | 2026-11-22 | 2 | 5 | 6 | 1 | 8 | 4 |
+| last60d | 2026-10-23 | 9 | 10 | 13 | 3 | 11 | 7 |
+| 90d | 2026-09-23 | 52 | 62 | 15 | 21 | 15 | 50 |
+| last180d | 2026-06-25 | 99 | 110 | 15 | 36 | 15 | 92 |
+| 360d | 2025-12-27 | 100 | 324 | 15 | 57 | 16 | 243 |
+| last720d | 2025-01-01 | 100 | 401 | 15 | 69 | 19 | 576 |
 
 ## Release 资产
 
@@ -93,6 +93,15 @@ x install wakatime-cli
 | [wakatime-cli-windows-amd64.zip](https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-amd64.zip) | 8.3 MiB | `native/win/x64` |
 | [wakatime-cli-windows-arm64.zip](https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-arm64.zip) | 7.5 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/wakatime-cli) 上共有 **19** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.28.5` | ✅ latest |
+| Nix unstable | `2.28.4` | ⚠️ outdated |
+
 ## 改进这些数据
 
 wakatime-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wakatime-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +111,4 @@ wakatime-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:33:15Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:42:22Z._
