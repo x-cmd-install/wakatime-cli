@@ -58,12 +58,12 @@ x install wakatime-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 5 | 6 | 1 | 8 | 4 |
-| last60d | 2026-10-24 | 6 | 10 | 13 | 3 | 11 | 7 |
-| 90d | 2026-09-24 | 50 | 59 | 15 | 20 | 15 | 50 |
-| last180d | 2026-06-26 | 94 | 110 | 15 | 36 | 15 | 92 |
-| 360d | 2025-12-28 | 100 | 324 | 15 | 57 | 16 | 243 |
-| last720d | 2025-01-02 | 100 | 400 | 15 | 68 | 19 | 576 |
+| 30d | 2026-11-24 | 2 | 5 | 6 | 1 | 8 | 4 |
+| last60d | 2026-10-25 | 6 | 10 | 13 | 3 | 11 | 7 |
+| 90d | 2026-09-25 | 47 | 52 | 15 | 18 | 15 | 50 |
+| last180d | 2026-06-27 | 94 | 110 | 15 | 36 | 15 | 92 |
+| 360d | 2025-12-29 | 100 | 324 | 15 | 56 | 16 | 243 |
+| last720d | 2025-01-03 | 100 | 398 | 15 | 68 | 19 | 574 |
 
 ## Release 资产
 
@@ -93,15 +93,6 @@ x install wakatime-cli
 | [wakatime-cli-windows-amd64.zip](https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-amd64.zip) | 8.3 MiB | `native/win/x64` |
 | [wakatime-cli-windows-arm64.zip](https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-arm64.zip) | 7.5 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/wakatime-cli) 上共有 **19** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.28.5` | ✅ latest |
-| Nix unstable | `2.28.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 wakatime-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wakatime-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -111,4 +102,4 @@ wakatime-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T07:08:33Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:15:38Z._
