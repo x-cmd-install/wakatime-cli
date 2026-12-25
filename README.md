@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 470 · **Forks**: 106 · **Open issues**: 422 · **Contributors**: 20
+- **Stars**: 471 · **Forks**: 107 · **Open issues**: 424 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 852 · **Merged PRs**: 1110 · **Open PRs**: 15 · **Closed issues**: 399 · **Open issues**: 23 · **Commits**: 1944
+- **Releases**: 852 · **Merged PRs**: 1110 · **Open PRs**: 15 · **Closed issues**: 399 · **Open issues**: 25 · **Commits**: 1944
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 5 | 6 | 1 | 8 | 4 |
-| last60d | 2026-10-25 | 6 | 10 | 13 | 3 | 11 | 7 |
-| 90d | 2026-09-25 | 47 | 52 | 15 | 18 | 15 | 50 |
-| last180d | 2026-06-27 | 94 | 110 | 15 | 36 | 15 | 92 |
-| 360d | 2025-12-29 | 100 | 324 | 15 | 56 | 16 | 243 |
-| last720d | 2025-01-03 | 100 | 398 | 15 | 68 | 19 | 574 |
+| 30d | 2026-11-25 | 2 | 5 | 5 | 1 | 10 | 4 |
+| last60d | 2026-10-26 | 6 | 10 | 13 | 2 | 13 | 7 |
+| 90d | 2026-09-26 | 40 | 48 | 15 | 17 | 17 | 50 |
+| last180d | 2026-06-28 | 94 | 110 | 15 | 36 | 17 | 92 |
+| 360d | 2025-12-30 | 100 | 324 | 15 | 56 | 18 | 243 |
+| last720d | 2025-01-04 | 100 | 398 | 15 | 68 | 21 | 572 |
 
 ## Release assets
 
@@ -93,6 +93,15 @@ Lowest-scoring checks:
 | [wakatime-cli-windows-amd64.zip](https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-amd64.zip) | 8.3 MiB | `native/win/x64` |
 | [wakatime-cli-windows-arm64.zip](https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-arm64.zip) | 7.5 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/wakatime-cli). **8** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.28.5` | ✅ latest |
+| Nix unstable | `2.28.4` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wakatime-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wakatime-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +111,4 @@ Install metadata for wakatime-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:37Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:03:10Z._
