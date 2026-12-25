@@ -1,9 +1,9 @@
-- repo: gentoo_ovl_guru
+- repo: liguros_develop
   srcname: dev-util/wakatime-cli
   visiblename: dev-util/wakatime-cli
-  version: 1.28.6
+  version: 1.27.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Command line interface to WakaTime used by all WakaTime plugins
   maintainers:
     - ezzieyguywuf@gmail.com
@@ -27,6 +27,23 @@
     - glucy2@aur
   licenses:
     - BSD-3-Clause
+- repo: gentoo_ovl_guru
+  srcname: dev-util/wakatime-cli
+  visiblename: dev-util/wakatime-cli
+  version: 1.28.6
+  origversion: null
+  status: outdated
+  summary: Command line interface to WakaTime used by all WakaTime plugins
+  maintainers:
+    - ezzieyguywuf@gmail.com
+  licenses:
+    - BSD
+    - MIT
+    - MPL-2.0
+    - BSD-2
+    - Apache-2.0
+  categories:
+    - dev-util
 - repo: gentoo_ovl_guru
   srcname: dev-util/wakatime-cli
   visiblename: dev-util/wakatime-cli
@@ -69,23 +86,6 @@
   categories:
     - dev-util
 - repo: liguros_stable
-  srcname: dev-util/wakatime-cli
-  visiblename: dev-util/wakatime-cli
-  version: 1.27.0
-  origversion: null
-  status: legacy
-  summary: Command line interface to WakaTime used by all WakaTime plugins
-  maintainers:
-    - ezzieyguywuf@gmail.com
-  licenses:
-    - BSD
-    - MIT
-    - MPL-2.0
-    - BSD-2
-    - Apache-2.0
-  categories:
-    - dev-util
-- repo: liguros_develop
   srcname: dev-util/wakatime-cli
   visiblename: dev-util/wakatime-cli
   version: 1.27.0
@@ -234,3 +234,15 @@
   summary: Command line interface used by all WakaTime text editor plugins
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: wakatime
+  binname: wakatime
+  visiblename: wakatime
+  version: 2.28.5
+  origversion: 2.28.5-2
+  status: newest
+  summary: Command line interface used by all WakaTime text editor plugins
+  maintainers:
+    - glucy2@aur
+  licenses:
+    - BSD-3-Clause
