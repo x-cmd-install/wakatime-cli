@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 472 · **Forks**: 108 · **Open issues**: 425 · **Contributors**: 20
+- **Stars**: 473 · **Forks**: 109 · **Open issues**: 426 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 852 · **Merged PRs**: 1110 · **Open PRs**: 16 · **Closed issues**: 399 · **Open issues**: 26 · **Commits**: 1944
+- **Releases**: 852 · **Merged PRs**: 1110 · **Open PRs**: 16 · **Closed issues**: 399 · **Open issues**: 27 · **Commits**: 1944
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 5 | 5 | 1 | 10 | 4 |
-| last60d | 2026-10-27 | 6 | 9 | 14 | 2 | 14 | 7 |
-| 90d | 2026-09-27 | 37 | 48 | 16 | 17 | 18 | 50 |
-| last180d | 2026-06-29 | 94 | 107 | 16 | 36 | 18 | 92 |
-| 360d | 2025-12-31 | 100 | 324 | 16 | 56 | 19 | 243 |
-| last720d | 2025-01-05 | 100 | 396 | 16 | 68 | 22 | 571 |
+| 30d | 2026-11-28 | 2 | 5 | 4 | 1 | 11 | 4 |
+| last60d | 2026-10-29 | 5 | 9 | 14 | 2 | 15 | 6 |
+| 90d | 2026-09-29 | 37 | 45 | 15 | 15 | 19 | 47 |
+| last180d | 2026-07-01 | 88 | 104 | 16 | 35 | 19 | 89 |
+| 360d | 2026-01-02 | 100 | 324 | 16 | 56 | 20 | 240 |
+| last720d | 2025-01-07 | 100 | 393 | 16 | 67 | 23 | 566 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for wakatime-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:57:12Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:46:35Z._
